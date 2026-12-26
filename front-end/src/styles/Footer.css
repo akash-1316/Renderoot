@@ -1,0 +1,343 @@
+
+/* =========================================
+   RENDEROOT FOOTER
+   Brand Colors:
+   Red: #CC0000
+   Off-white: #FAF9F6
+   Charcoal: #212121
+========================================= */
+
+.footer {
+  width: 100%;
+  background: #212121;
+  color: #FAF9F6;
+  padding: 85px 0 25px;
+  overflow: hidden;
+}
+
+.footer-container {
+  width: min(1200px, 90%);
+  margin: 0 auto;
+}
+
+/* =========================================
+   FOOTER MAIN GRID
+========================================= */
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 1.5fr 0.8fr 1.2fr 1fr;
+  gap: 45px;
+  padding: 10px 0 75px;
+}
+
+/* =========================================
+   BRAND & LOGO
+========================================= */
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-logo {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  margin-bottom: 22px;
+}
+
+.footer-logo img {
+  display: block;
+  width: 190px;
+  height: 75px;
+  object-fit: contain;
+  object-position: left center;
+  max-width: 100%;
+}
+
+.footer-brand > p {
+  color: #999;
+  font-size: 14px;
+  line-height: 1.9;
+  max-width: 300px;
+}
+
+/* =========================================
+   SOCIAL MEDIA ICONS
+========================================= */
+
+.footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.footer-socials a {
+  width: 40px;
+  height: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #FAF9F6;
+  background: transparent;
+  border: 1px solid #444;
+  border-radius: 50%;
+
+  font-size: 17px;
+  text-decoration: none;
+
+  transition:
+    color 0.3s ease,
+    background 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
+}
+
+.footer-socials a:hover {
+  color: #fff;
+  background: #CC0000;
+  border-color: #CC0000;
+  transform: translateY(-5px);
+}
+
+/* =========================================
+   FOOTER LINKS
+========================================= */
+
+.footer-links,
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 17px;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+  color: #CC0000;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.footer-links a,
+.footer-contact > a {
+  color: #aaa;
+  font-size: 14px;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover,
+.footer-contact > a:hover {
+  color: #FAF9F6;
+}
+
+/* =========================================
+   CONTACT
+========================================= */
+
+.footer-contact p {
+  color: #888;
+  font-size: 13px;
+  line-height: 1.8;
+  max-width: 230px;
+}
+
+.footer-contact .footer-contact-link {
+  display: inline-block;
+  color: #CC0000;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-top: 5px;
+}
+
+.footer-contact .footer-contact-link:hover {
+  color: #FAF9F6;
+}
+
+/* =========================================
+   FOOTER BOTTOM BAR
+========================================= */
+
+.footer-bottom {
+  border-top: 1px solid #444;
+  padding-top: 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-bottom p,
+.back-to-top {
+  color: #888;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  line-height: 1.7;
+  text-decoration: none;
+}
+
+.footer-bottom p span {
+  color: #CC0000;
+  font-size: 15px;
+}
+
+.back-to-top {
+  transition: color 0.3s ease;
+}
+
+.back-to-top:hover {
+  color: #CC0000;
+}
+
+/* =========================================
+   TABLET RESPONSIVENESS
+========================================= */
+
+@media (max-width: 1024px) {
+  .footer-container {
+    width: 92%;
+  }
+
+  .footer-main {
+    grid-template-columns: 1.3fr 0.8fr 1fr;
+    gap: 40px 30px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVENESS
+========================================= */
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 70px 0 25px;
+  }
+
+  .footer-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 40px 25px;
+    padding-bottom: 50px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-logo img {
+    width: 165px;
+    height: 65px;
+  }
+
+  .footer-brand > p {
+    font-size: 13px;
+  }
+
+  .footer-links h3,
+  .footer-contact h3 {
+    font-size: 11px;
+  }
+
+  .footer-links a,
+  .footer-contact > a {
+    font-size: 13px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 13px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .footer {
+    padding-top: 60px;
+  }
+
+  .footer-container {
+    width: 90%;
+  }
+
+  .footer-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 35px 18px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-logo img {
+    width: 145px;
+    height: 58px;
+  }
+
+  .footer-socials {
+    gap: 12px;
+  }
+
+  .footer-socials a {
+    width: 36px;
+    height: 36px;
+    font-size: 15px;
+  }
+
+  .footer-links,
+  .footer-contact {
+    gap: 14px;
+  }
+
+  .footer-links h3,
+  .footer-contact h3 {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+  }
+
+  .footer-links a,
+  .footer-contact > a {
+    font-size: 12px;
+  }
+
+  .footer-contact p {
+    font-size: 12px;
+  }
+
+  .footer-bottom p,
+  .back-to-top {
+    font-size: 9px;
+  }
+}
+
+/* =========================================
+   VERY SMALL MOBILE
+========================================= */
+
+@media (max-width: 350px) {
+  .footer-main {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-brand {
+    grid-column: auto;
+  }
+}

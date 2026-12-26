@@ -1,0 +1,84 @@
+
+import "../styles/Team.css";
+
+const teamMembers = [
+  {
+    name: "Harsha",
+    role: "Founder & Creative Director",
+    image: "/assets/images/team/member 1.png",
+    rotation: "-3deg",
+  },
+  {
+    name: "Team Member",
+    role: "Creative Strategist",
+    image: "/assets/images/team/member 2.png",
+    rotation: "2deg",
+  },
+  {
+    name: "Team Member",
+    role: "Content Creator",
+    image: "/assets/images/team/member3.jpg",
+    rotation: "-2deg",
+  },
+  {
+    name: "Team Member",
+    role: "Digital Marketing Lead",
+    image: "/assets/images/team/member4.jpg",
+    rotation: "3deg",
+  },
+];
+
+function Team() {
+  return (
+    <section id="team" className="team-section">
+      <div className="team-container">
+
+        <div className="team-heading">
+          <p className="team-eyebrow">THE PEOPLE BEHIND THE IDEAS</p>
+
+          <h2 className="section-heading">
+            Meet the <span className="red-text">Minds.</span>
+          </h2>
+
+          <p className="team-description">
+            A team of creative thinkers, storytellers, and digital
+            strategists turning bold ideas into meaningful impact.
+          </p>
+        </div>
+
+        <div className="team-grid">
+          {teamMembers.map((member, index) => (
+            <div
+              className="team-card"
+              key={index}
+              style={{ "--rotation": member.rotation }}
+            >
+              <div className="polaroid">
+                <div className="team-image-wrapper">
+                  <img
+                    src={member.image}
+                    alt={member.name}
+                    className="team-image"
+                  />
+                </div>
+
+                <div className="polaroid-caption">
+                  <h3>{member.name}</h3>
+                  <p>{member.role}</p>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <div className="team-bottom">
+          <span>CREATIVITY IS A TEAM SPORT.</span>
+          <span className="team-star">✳</span>
+        </div>
+
+      </div>
+    </section>
+  );
+}
+
+export default Team;

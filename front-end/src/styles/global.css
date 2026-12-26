@@ -1,0 +1,152 @@
+@font-face {
+  font-family: "Audiowide";
+  src: url("/assets/Audiowide-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-display: swap;
+}
+
+:root {
+  --red: #CC0000;
+  --red-dark: #A80000;
+  --cream: #FAF9F6;
+  --black: #212121;
+  --white: #FFFFFF;
+  --muted: #777777;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  font-family: "Roboto", Arial, sans-serif;
+  background: var(--cream);
+  color: var(--black);
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+::selection {
+  background: var(--red);
+  color: white;
+}
+
+.container {
+  width: min(1200px, 90%);
+  margin: auto;
+}
+
+.section-label {
+  color: var(--red);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.section-heading {
+  font-size: clamp(36px, 5vw, 64px);
+  line-height: 1.1;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.red-text {
+  color: var(--red);
+}
+
+section {
+  scroll-margin-top: 85px;
+}
+
+/* =================================
+   GLOBAL RESPONSIVE SETTINGS
+================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+img,
+video,
+svg {
+  max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+.container {
+  width: min(1200px, 90%);
+  margin-inline: auto;
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+  .container {
+    width: 92%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  html {
+    scroll-padding-top: 75px;
+  }
+
+  .container {
+    width: 90%;
+  }
+
+  .section-heading {
+    font-size: clamp(32px, 8vw, 48px);
+    line-height: 1.15;
+  }
+}
+
+/* Small mobile */
+@media (max-width: 380px) {
+  .container {
+    width: 92%;
+  }
+
+  .section-heading {
+    font-size: 32px;
+  }
+}

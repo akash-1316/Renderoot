@@ -1,0 +1,271 @@
+
+.contact-section {
+  background: #FAF9F6;
+  color: #212121;
+  padding: 120px 0 70px;
+}
+
+.contact-container {
+  width: min(1200px, 90%);
+  margin: auto;
+}
+
+.contact-eyebrow {
+  color: #CC0000;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.contact-heading h2 {
+  font-size: clamp(48px, 8vw, 100px);
+  line-height: 1.02;
+  font-weight: 900;
+  letter-spacing: -4px;
+}
+
+.contact-heading h2 span {
+  color: #CC0000;
+}
+
+.contact-description {
+  max-width: 500px;
+  margin-top: 25px;
+  color: #666;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.contact-content {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 100px;
+  margin-top: 90px;
+}
+
+.contact-info h3 {
+  font-size: 27px;
+  margin-bottom: 15px;
+}
+
+.contact-info > p {
+  color: #777;
+  line-height: 1.8;
+  max-width: 350px;
+  margin-bottom: 55px;
+}
+
+.contact-detail {
+  margin-bottom: 40px;
+}
+
+.contact-detail > span {
+  display: block;
+  color: #CC0000;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+
+.contact-detail > a {
+  color: #212121;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+.contact-socials {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.contact-socials a {
+  color: #212121;
+  text-decoration: none;
+  font-size: 15px;
+  width: fit-content;
+  transition: color 0.3s ease;
+}
+
+.contact-socials a:hover {
+  color: #CC0000;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-group label {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 16px 0;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  background: transparent;
+  color: #212121;
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #CC0000;
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #999;
+}
+
+.contact-submit {
+  width: fit-content;
+  padding: 18px 28px;
+  border: none;
+  background: #CC0000;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.contact-submit span {
+  margin-left: 20px;
+  font-size: 18px;
+}
+
+.contact-submit:hover {
+  background: #212121;
+  transform: translateY(-4px);
+}
+
+.contact-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 100px;
+  padding-top: 25px;
+  border-top: 1px solid #ddd;
+}
+
+.contact-bottom span:first-child {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.contact-star {
+  color: #CC0000;
+  font-size: 35px;
+}
+
+/* Tablet */
+@media (max-width: 850px) {
+  .contact-content {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .contact-section {
+    padding: 80px 0 50px;
+  }
+
+  .contact-heading h2 {
+    letter-spacing: -2px;
+  }
+
+  .contact-content {
+    margin-top: 55px;
+  }
+
+  .contact-info h3 {
+    font-size: 23px;
+  }
+
+  .contact-bottom {
+    margin-top: 65px;
+  }
+
+  .contact-bottom span:first-child {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+}
+@media (max-width: 768px) {
+  .contact-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    margin-top: 55px;
+  }
+
+  .contact-heading h2 {
+    font-size: clamp(42px, 10vw, 65px);
+    letter-spacing: -2px;
+  }
+
+  .contact-form {
+    width: 100%;
+  }
+
+  .contact-submit {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+.contact-feedback {
+  padding: 15px 18px;
+  font-size: 14px;
+  line-height: 1.6;
+  border-left: 3px solid;
+}
+
+.contact-feedback.success {
+  color: #176b38;
+  background: #eaf6ee;
+  border-color: #176b38;
+}
+
+.contact-feedback.error {
+  color: #b00020;
+  background: #fff0f0;
+  border-color: #b00020;
+}
+
+.contact-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.contact-submit:disabled:hover {
+  background: #CC0000;
+}
