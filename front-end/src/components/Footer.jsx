@@ -107,7 +107,7 @@ function Footer() {
             <h3>GET IN TOUCH</h3>
 
             <a href="mailto:hello@renderoot.com">
-              hello@renderoot.com
+              hr.renderoot@gmail.com
             </a>
 
             <p>
