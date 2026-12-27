@@ -20,24 +20,19 @@ const services = [
 const socialLinks = [
   {
     name: "Instagram",
-    url: "https://www.instagram.com/yourusername/",
+    url: "https://www.instagram.com/official_renderoot?lqvp=MTI5OGcwNW5yZ2duNg==",
     icon: <FaInstagram />,
   },
   {
     name: "LinkedIn",
-    url: "https://www.linkedin.com/",
+    url: "https://www.linkedin.com/company/renderoot/",
     icon: <FaLinkedinIn />,
   },
   {
     name: "Facebook",
-    url: "https://www.facebook.com/",
+    url: "https://www.facebook.com/share/1FogguL9iR/?mibextid=wwXIfr",
     icon: <FaFacebookF />,
-  },
-  {
-    name: "YouTube",
-    url: "https://www.youtube.com/",
-    icon: <FaYoutube />,
-  },
+  }
 ];
 
 function Footer() {
