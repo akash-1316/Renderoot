@@ -11,7 +11,7 @@ import {
   FileText,
 } from "lucide-react";
 
-import "../styles/Apply.css";
+import "../styles/apply.css";
 
 const internshipPrograms = [
   "Editing and Designing",
