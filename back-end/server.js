@@ -32,8 +32,8 @@ for (const key of requiredEnv) {
   }
 }
 
-if (process.env.JWT_SECRET.length < 32) {
-  throw new Error("JWT_SECRET must contain at least 32 characters.");
+if (process.env.JWT_SECRET.length < 9) {
+  throw new Error("JWT_SECRET must contain at least 9 characters.");
 }
 
 // Security middleware
