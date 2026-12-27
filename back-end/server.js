@@ -4,12 +4,13 @@ import "dotenv/config";
 import express from "express";
 import cors from "cors";
 import helmet from "helmet";
-import rateLimit from "express-rate-limit";
+import { rateLimit } from "express-rate-limit";
 
 import connectDB from "./config/db.js";
 
 import contactRoutes from "./routes/contactRoutes.js";
 import adminRoutes from "./routes/adminRoutes.js";
+import applicationRoutes from "./routes/applicationRoutes.js";
 
 import { initializeAdmin } from "./controllers/adminController.js";
 
@@ -17,7 +18,6 @@ const app = express();
 
 const PORT = process.env.PORT || 5000;
 
-// Validate required environment variables
 const requiredEnv = [
   "MONGO_URI",
   "JWT_SECRET",
@@ -32,8 +32,8 @@ for (const key of requiredEnv) {
   }
 }
 
-if (process.env.JWT_SECRET.length < 11) {
-  throw new Error("JWT_SECRET must contain at least 11 characters.");
+if (process.env.JWT_SECRET.length < 32) {
+  throw new Error("JWT_SECRET must contain at least 32 characters.");
 }
 
 // Security middleware
@@ -41,7 +41,9 @@ app.use(helmet());
 
 app.use(
   cors({
-    origin: process.env.CLIENT_URL.split(",").map((url) => url.trim()),
+    origin: process.env.CLIENT_URL.split(",").map((url) =>
+      url.trim()
+    ),
     methods: ["GET", "POST", "PATCH", "DELETE"],
     allowedHeaders: ["Content-Type", "Authorization"],
   })
@@ -58,6 +60,17 @@ const contactLimiter = rateLimit({
   message: {
     success: false,
     message: "Too many submissions. Please try again later.",
+  },
+});
+
+const applicationLimiter = rateLimit({
+  windowMs: 60 * 60 * 1000,
+  limit: 5,
+  standardHeaders: "draft-8",
+  legacyHeaders: false,
+  message: {
+    success: false,
+    message: "Too many applications. Please try again later.",
   },
 });
 
@@ -82,6 +95,8 @@ app.get("/", (req, res) => {
 
 // API routes
 app.use("/api/contact", contactLimiter, contactRoutes);
+
+app.use("/api/applications", applicationLimiter, applicationRoutes);
 
 app.use("/api/admin/login", loginLimiter);
 
@@ -112,7 +127,7 @@ const startServer = async () => {
 
     await initializeAdmin();
 
-    app.listen(PORT, () => {
+    app.listen(PORT, "0.0.0.0", () => {
       console.log(`Renderoot API running on port ${PORT}`);
     });
   } catch (error) {

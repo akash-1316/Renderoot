@@ -1,0 +1,443 @@
+
+/* =========================================
+   RENDEROOT APPLICATION PAGE
+========================================= */
+
+.apply-page {
+  --apply-red: #CC0000;
+  --apply-red-dark: #a80000;
+  --apply-cream: #FAF9F6;
+  --apply-black: #212121;
+  --apply-grey: #777777;
+
+  background: var(--apply-cream);
+  color: var(--apply-black);
+  min-height: 100vh;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.apply-hero {
+  padding: 155px 8% 75px;
+  background: var(--apply-black);
+  color: #fff;
+}
+
+.apply-hero-inner {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.apply-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 12px;
+  margin-bottom: 55px;
+  transition: color 0.25s ease;
+}
+
+.apply-back-link:hover {
+  color: #fff;
+}
+
+.apply-eyebrow {
+  display: block;
+  color: #ff5555;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.apply-hero h1 {
+  margin: 20px 0;
+  font-size: clamp(45px, 6vw, 75px);
+  line-height: 1.1;
+  letter-spacing: -2.5px;
+}
+
+.apply-hero h1 span {
+  color: #ff4545;
+}
+
+.apply-hero p {
+  max-width: 560px;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   FORM SECTION
+========================================= */
+
+.apply-form-section {
+  padding: 85px 7%;
+}
+
+.apply-form-container {
+  max-width: 1050px;
+  margin: auto;
+  padding: 55px;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow: 0 15px 55px rgba(0, 0, 0, 0.035);
+}
+
+.apply-form-heading {
+  padding-bottom: 35px;
+  border-bottom: 1px solid #ededed;
+  margin-bottom: 40px;
+}
+
+.apply-form-heading > span {
+  color: var(--apply-red);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.apply-form-heading h2 {
+  margin: 13px 0 8px;
+  font-size: 32px;
+  letter-spacing: -1px;
+}
+
+.apply-form-heading p {
+  margin: 0;
+  color: var(--apply-grey);
+  font-size: 12px;
+}
+
+.apply-form-heading p span,
+.apply-field label span {
+  color: var(--apply-red);
+}
+
+/* =========================================
+   FORM BLOCKS
+========================================= */
+
+.apply-form-block {
+  padding: 35px 0;
+  border-bottom: 1px solid #ededed;
+}
+
+.apply-block-heading {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  margin-bottom: 30px;
+}
+
+.apply-block-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(204, 0, 0, 0.07);
+  color: var(--apply-red);
+  border-radius: 5px;
+}
+
+.apply-block-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.apply-block-heading > div:last-child > span {
+  display: block;
+  color: var(--apply-red);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 5px;
+}
+
+.apply-block-heading h3 {
+  margin: 0;
+  font-size: 19px;
+}
+
+/* =========================================
+   INPUT GRID
+========================================= */
+
+.apply-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px 22px;
+}
+
+.apply-field {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.apply-full-width {
+  grid-column: 1 / -1;
+}
+
+.apply-field label {
+  margin-bottom: 10px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.apply-field input,
+.apply-field select,
+.apply-field textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 14px 15px;
+  background: #fff;
+  color: var(--apply-black);
+  border: 1px solid #e4e4e4;
+  border-radius: 3px;
+  outline: none;
+  font-family: inherit;
+  font-size: 13px;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.apply-field input,
+.apply-field select {
+  min-height: 48px;
+}
+
+.apply-field textarea {
+  resize: vertical;
+  min-height: 100px;
+  line-height: 1.7;
+}
+
+.apply-field input::placeholder,
+.apply-field textarea::placeholder {
+  color: #aaa;
+}
+
+.apply-field input:focus,
+.apply-field select:focus,
+.apply-field textarea:focus {
+  border-color: var(--apply-red);
+  box-shadow: 0 0 0 3px rgba(204, 0, 0, 0.07);
+}
+
+.apply-field .invalid {
+  border-color: var(--apply-red);
+}
+
+.apply-error {
+  display: block;
+  margin-top: 7px;
+  color: var(--apply-red);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* =========================================
+   RESUME UPLOAD
+========================================= */
+
+.apply-upload-box {
+  min-height: 165px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  text-align: center;
+  color: var(--apply-red);
+  background: #fffafa;
+  border: 1px dashed rgba(204, 0, 0, 0.4);
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.apply-upload-box:hover {
+  background: #fff4f4;
+  border-color: var(--apply-red);
+}
+
+.apply-upload-box strong {
+  color: var(--apply-black);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.apply-upload-box span {
+  color: var(--apply-grey);
+  font-size: 11px;
+}
+
+.apply-upload-box input {
+  display: none;
+}
+
+/* =========================================
+   DECLARATION
+========================================= */
+
+.apply-declaration {
+  padding: 30px 0;
+}
+
+.apply-checkbox {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.apply-checkbox input {
+  width: 17px;
+  height: 17px;
+  margin-top: 2px;
+  flex-shrink: 0;
+  accent-color: var(--apply-red);
+}
+
+.apply-checkbox span {
+  color: var(--apply-grey);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.apply-checkbox strong {
+  color: var(--apply-red);
+}
+
+/* =========================================
+   SUBMIT
+========================================= */
+
+.apply-submit-area {
+  padding-top: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.apply-submit-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  min-height: 52px;
+  padding: 0 25px;
+  border: none;
+  border-radius: 3px;
+  background: var(--apply-red);
+  color: #fff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.apply-submit-btn:hover {
+  background: var(--apply-red-dark);
+  transform: translateY(-2px);
+}
+
+.apply-submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.apply-submit-area p {
+  margin: 0;
+  color: var(--apply-grey);
+  font-size: 11px;
+}
+
+.apply-submit-message {
+  margin-top: 20px;
+  padding: 14px 16px;
+  background: #fff5f5;
+  color: var(--apply-red);
+  border-left: 3px solid var(--apply-red);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+  .apply-hero {
+    padding: 130px 7% 60px;
+  }
+
+  .apply-back-link {
+    margin-bottom: 40px;
+  }
+
+  .apply-hero h1 {
+    font-size: 48px;
+  }
+
+  .apply-form-section {
+    padding: 55px 5%;
+  }
+
+  .apply-form-container {
+    padding: 35px 25px;
+  }
+
+  .apply-form-heading h2 {
+    font-size: 27px;
+  }
+}
+
+@media (max-width: 550px) {
+  .apply-hero h1 {
+    font-size: 40px;
+    letter-spacing: -1.5px;
+  }
+
+  .apply-form-section {
+    padding: 35px 4%;
+  }
+
+  .apply-form-container {
+    padding: 28px 19px;
+  }
+
+  .apply-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .apply-full-width {
+    grid-column: auto;
+  }
+
+  .apply-block-heading h3 {
+    font-size: 17px;
+  }
+
+  .apply-block-icon {
+    width: 43px;
+    height: 43px;
+  }
+
+  .apply-submit-btn {
+    width: 100%;
+  }
+
+  .apply-upload-box {
+    padding: 25px 15px;
+  }
+}

@@ -1,4 +1,6 @@
+
 import { useEffect, useState } from "react";
+import { Link, useLocation } from "react-router-dom";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 import "../styles/navbar.css";
 
@@ -7,47 +9,67 @@ const links = [
   { name: "About", id: "about" },
   { name: "Our Team", id: "team" },
   { name: "Testimonials", id: "testimonials" },
+  { name: "Internships", path: "/internships" },
   { name: "Contact", id: "contact" },
 ];
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const location = useLocation();
 
   useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 40);
-    };
+    const handleScroll = () => setScrolled(window.scrollY > 40);
 
     window.addEventListener("scroll", handleScroll);
+    handleScroll();
+
     return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+  }, [location.pathname]);
 
   const closeMenu = () => setMenuOpen(false);
 
   return (
     <header className={`navbar ${scrolled ? "scrolled" : ""}`}>
       <div className="nav-container">
-        <a href="#home" className="brand" onClick={closeMenu}>
-          <img
-            src="/assets/Renderoot Jpg.png"
-            alt="Renderoot"
-          />
-        </a>
+        <Link
+          to="/"
+          className="brand"
+          onClick={closeMenu}
+        >
+          <img src="/assets/Renderoot Jpg.png" alt="Renderoot" />
+        </Link>
 
         <nav className={menuOpen ? "nav-links active" : "nav-links"}>
-          {links.map((link) => (
-            <a
-              key={link.id}
-              href={`#${link.id}`}
-              onClick={closeMenu}
-            >
-              {link.name}
-            </a>
-          ))}
+          {links.map((link) =>
+            link.path ? (
+              <Link
+                key={link.name}
+                to={link.path}
+                className={
+                  location.pathname === link.path ? "active-link" : ""
+                }
+                onClick={closeMenu}
+              >
+                {link.name}
+              </Link>
+            ) : (
+              <a
+                key={link.id}
+                href={
+                  location.pathname === "/"
+                    ? `#${link.id}`
+                    : `/#${link.id}`
+                }
+                onClick={closeMenu}
+              >
+                {link.name}
+              </a>
+            )
+          )}
 
           <a
-            href="#contact"
+            href={location.pathname === "/" ? "#contact" : "/#contact"}
             className="nav-cta"
             onClick={closeMenu}
           >
@@ -59,6 +81,7 @@ export default function Navbar() {
           className="menu-toggle"
           onClick={() => setMenuOpen(!menuOpen)}
           aria-label="Toggle navigation"
+          aria-expanded={menuOpen}
         >
           {menuOpen ? <X /> : <Menu />}
         </button>

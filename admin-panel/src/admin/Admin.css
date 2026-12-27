@@ -1986,3 +1986,41 @@ select:focus-visible {
     font-size: 20px;
   }
 }
+
+/* =========================================
+   DASHBOARD SIDEBAR NAVIGATION
+========================================= */
+
+.admin-sidebar .sidebar-nav-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: none;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: inherit;
+}
+
+.admin-sidebar .sidebar-nav-item.active {
+  background: var(--admin-red, #CC0000);
+  color: #ffffff;
+}
+
+.admin-sidebar .sidebar-nav-item:not(.active):hover {
+  background: #303030;
+  color: #ffffff;
+}
+
+.admin-sidebar .sidebar-nav-item:focus-visible {
+  outline: 2px solid #CC0000;
+  outline-offset: 3px;
+}
+
+/* Applications navigation spacing */
+.admin-sidebar .sidebar-nav-item span {
+  white-space: nowrap;
+}

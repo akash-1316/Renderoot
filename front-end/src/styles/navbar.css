@@ -1,23 +1,28 @@
+
 .navbar {
   position: fixed;
   top: 0;
   left: 0;
   width: 100%;
+  min-height: 100px;
   z-index: 1000;
-  padding: 18px 0;
-  transition: all 0.35s ease;
+  padding: 12px 6%;
+  display: flex;
+  align-items: center;
   background: transparent;
+  transition: all 0.35s ease;
 }
 
 .navbar.scrolled {
   background: rgba(250, 249, 246, 0.94);
   backdrop-filter: blur(16px);
   box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
-  padding: 11px 0;
+  padding-top: 8px;
+  padding-bottom: 8px;
 }
 
 .nav-container {
-  width: min(1320px, 92%);
+  width: min(1320px, 100%);
   margin: auto;
   display: flex;
   align-items: center;
@@ -25,8 +30,11 @@
 }
 
 .brand img {
-  width: 165px;
-  height: auto;
+  width: 155px;
+  height: 75px;
+  object-fit: contain;
+  object-position: left center;
+  mix-blend-mode: multiply;
 }
 
 .nav-links {
@@ -38,10 +46,11 @@
 .nav-links > a {
   font-size: 13px;
   font-weight: 600;
-  transition: color 0.25s;
+  transition: color 0.25s ease;
 }
 
-.nav-links > a:hover {
+.nav-links > a:hover,
+.nav-links > a.active-link {
   color: var(--red);
 }
 
@@ -53,7 +62,7 @@
   color: white;
   padding: 13px 20px;
   border-radius: 4px;
-  transition: 0.3s;
+  transition: 0.3s ease;
 }
 
 .nav-links .nav-cta:hover {
@@ -67,11 +76,19 @@
   background: none;
   border: none;
   color: var(--black);
+  cursor: pointer;
 }
 
+/* Tablet and Mobile */
 @media (max-width: 850px) {
+  .navbar {
+    min-height: 80px;
+    padding: 10px 5%;
+  }
+
   .brand img {
-    width: 140px;
+    width: 125px;
+    height: 60px;
   }
 
   .menu-toggle {
@@ -80,7 +97,7 @@
   }
 
   .nav-links {
-    position: absolute;
+    position: fixed;
     top: 0;
     right: -100%;
     width: min(360px, 85%);
@@ -93,7 +110,7 @@
     padding: 40px;
     gap: 30px;
     transition: right 0.35s ease;
-    box-shadow: -10px 0 30px rgba(0,0,0,0.08);
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.08);
   }
 
   .nav-links.active {
@@ -103,40 +120,8 @@
   .nav-links > a {
     font-size: 18px;
   }
-}
-/* Navbar logo sizing */
-.navbar {
-  min-height: 100px;
-  padding: 12px 6%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
 
-.navbar img {
-  width: 155px;
-  height: 75px;
-  object-fit: contain;
-  object-position: left center;
-  mix-blend-mode: multiply;
-}
-
-/* Keep navigation vertically centered */
-.navbar nav {
-  display: flex;
-  align-items: center;
-  gap: 38px;
-}
-
-/* Responsive logo */
-@media (max-width: 768px) {
-  .navbar {
-    min-height: 80px;
-    padding: 10px 5%;
-  }
-
-  .navbar img {
-    width: 125px;
-    height: 60px;
+  .nav-links .nav-cta {
+    font-size: 15px;
   }
 }
