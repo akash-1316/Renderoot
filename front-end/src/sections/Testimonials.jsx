@@ -4,23 +4,23 @@ import "../styles/Testimonials.css";
 const testimonials = [
   {
     quote:
-      "Renderoot helped us turn our ideas into a strong digital presence. Their creativity and execution made a real difference.",
-    name: "Client Name",
-    role: "Brand / Business Owner",
+      "We are impressed by RENDEROOT’s in-depth research, dedication, and exceptionally talented team. Their creativity, professionalism, and attention to detail truly set them apart.",
+    name: "Brand Visakha Dairy",
+    role: "Chairman",
     initials: "CN",
   },
   {
     quote:
-      "The team understood our vision and transformed it into content that connected with our audience.",
-    name: "Client Name",
-    role: "Marketing Manager",
+      "I appreciate RENDEROOT’s dedication, creative expertise, and research-driven approach to political video production, campaign communication, digital support, and public awareness. Their talented team demonstrates remarkable professionalism and commitment.",
+    name: "Shri adari anand kumar garu",
+    role: "BJP Andhra Pradesh Vice President",
     initials: "CN",
   },
   {
     quote:
-      "From strategy to execution, the entire experience was creative, professional, and result-oriented.",
-    name: "Client Name",
-    role: "Project Partner",
+      "I truly appreciated RENDEROOT’s approach, communication, and quality of work. Their passion and creativity gave me the confidence to entrust them with complete creative freedom. I believe in their team and vision.",
+    name: "Kanchipura Pure Veg",
+    role: "resshi kishan",
     initials: "CN",
   },
 ];
