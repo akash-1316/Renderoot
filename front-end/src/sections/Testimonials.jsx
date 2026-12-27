@@ -5,23 +5,23 @@ const testimonials = [
   {
     quote:
       "We are impressed by RENDEROOT’s in-depth research, dedication, and exceptionally talented team. Their creativity, professionalism, and attention to detail truly set them apart.",
-    name: "Brand Visakha Dairy",
+    name: "Visakha Dairy",
     role: "Chairman",
-    initials: "CN",
+    initials: "VD",
   },
   {
     quote:
       "I appreciate RENDEROOT’s dedication, creative expertise, and research-driven approach to political video production, campaign communication, digital support, and public awareness. Their talented team demonstrates remarkable professionalism and commitment.",
     name: "Shri adari anand kumar garu",
     role: "BJP Andhra Pradesh Vice President",
-    initials: "CN",
+    initials: "AAK",
   },
   {
     quote:
       "I truly appreciated RENDEROOT’s approach, communication, and quality of work. Their passion and creativity gave me the confidence to entrust them with complete creative freedom. I believe in their team and vision.",
     name: "Kanchipura Pure Veg",
     role: "resshi kishan",
-    initials: "CN",
+    initials: "KPV",
   },
 ];
 
