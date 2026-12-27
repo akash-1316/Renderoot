@@ -3,8 +3,8 @@ import "../styles/Team.css";
 
 const teamMembers = [
   {
-    name: "Harsha",
-    role: "Founder & Creative Director",
+    name: "Sasi Kumar",
+    role: "CEO",
     image: "/assets/images/team/member 1.png",
     rotation: "-3deg",
   },
