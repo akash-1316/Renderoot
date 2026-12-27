@@ -116,7 +116,7 @@ function Contact() {
             <div className="contact-detail">
               <span>EMAIL US</span>
               <a href="mailto:hello@renderoot.com">
-                hello@renderoot.com
+                hr.renderoot@gmail.com
               </a>
             </div>
 
@@ -124,9 +124,9 @@ function Contact() {
               <span>FOLLOW OUR JOURNEY</span>
 
               <div className="contact-socials">
-                <a href="#" target="_blank" rel="noreferrer">Instagram ↗</a>
-                <a href="#" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-                <a href="#" target="_blank" rel="noreferrer">Facebook ↗</a>
+                <a href="https://www.instagram.com/official_renderoot?lqvp=MTI5OGcwNW5yZ2duNg==" target="_blank" rel="noreferrer">Instagram ↗</a>
+                <a href="https://www.linkedin.com/company/renderoot/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+                <a href="https://www.facebook.com/share/1FogguL9iR/?mibextid=wwXIfr" target="_blank" rel="noreferrer">Facebook ↗</a>
               </div>
             </div>
           </div>
