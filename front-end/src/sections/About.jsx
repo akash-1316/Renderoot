@@ -3,9 +3,9 @@ import "../styles/About.css";
 
 const services = [
   {
-    title: "Political PR",
+    title: "Digital Growth Strategy",
     description:
-      "Strategic communication and digital presence that build public trust and influence.",
+      "Data-driven strategies that help businesses expand their digital reach.",
   },
   {
     title: "Social Media Management",
@@ -43,9 +43,9 @@ const services = [
       "Capturing important moments and transforming them into engaging digital stories.",
   },
   {
-    title: "Digital Growth Strategy",
+    title: "Political PR",
     description:
-      "Data-driven strategies that help businesses expand their digital reach.",
+      "Strategic communication and digital presence that build public trust and influence.",
   },
   {
     title: "Design & Branding",
