@@ -15,7 +15,7 @@ import {
   Clapperboard,
 } from "lucide-react";
 
-import "../styles/Internships.css";
+import "../styles/internships.css";
 
 // Internship programmes
 const internshipPrograms = [
