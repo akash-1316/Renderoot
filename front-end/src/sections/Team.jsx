@@ -39,8 +39,8 @@ const teamMembers = [
     rotation: "3deg",
   },
   {
-    name: "Social media manager",
-    role: "Design Lead",
+    name: "Bhavana Reddy",
+    role: "Social media manager",
     image: "/assets/images/team/member 7.png",
     rotation: "-2deg",
   },
