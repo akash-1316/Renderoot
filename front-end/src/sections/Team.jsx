@@ -33,13 +33,13 @@ const teamMembers = [
     rotation: "-2deg",
   },
   {
-    name: "Vinshitha Daniel ",
-    role: "Design Lead",
+    name: "Bhavana Karmisetti",
+    role: "Creative lead",
     image: "/assets/images/team/member 6.png",
     rotation: "3deg",
   },
   {
-    name: "Vinshitha Daniel ",
+    name: "Social media manager",
     role: "Design Lead",
     image: "/assets/images/team/member 7.png",
     rotation: "-2deg",
