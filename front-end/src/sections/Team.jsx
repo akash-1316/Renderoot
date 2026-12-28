@@ -17,28 +17,39 @@ const teamMembers = [
   {
     name: "Beswanth Sai Vardhan",
     role: "Marketing Lead",
-    image: "/assets/images/team/member3.jpg",
+    image: "/assets/images/team/member3.png",
     rotation: "-2deg",
   },
   {
     name: "Vinshitha Daniel ",
     role: "Design Lead",
-    image: "/assets/images/team/member4.jpg",
+    image: "/assets/images/team/member4.png",
     rotation: "3deg",
   },
   {
     name: "Vinshitha Daniel ",
     role: "Design Lead",
-    image: "/assets/images/team/member4.jpg",
+    image: "/assets/images/team/member5.png",
     rotation: "-2deg",
   },
   {
     name: "Vinshitha Daniel ",
     role: "Design Lead",
-    image: "/assets/images/team/member4.jpg",
+    image: "/assets/images/team/member6.png",
     rotation: "3deg",
   },
-  
+  {
+    name: "Vinshitha Daniel ",
+    role: "Design Lead",
+    image: "/assets/images/team/member7.png",
+    rotation: "-2deg",
+  },
+  {
+    name: "Vinshitha Daniel ",
+    role: "Design Lead",
+    image: "/assets/images/team/member8.png",
+    rotation: "3deg",
+  },
 ];
 
 function Team() {
