@@ -26,6 +26,19 @@ const teamMembers = [
     image: "/assets/images/team/member4.jpg",
     rotation: "3deg",
   },
+  {
+    name: "Vinshitha Daniel ",
+    role: "Design Lead",
+    image: "/assets/images/team/member4.jpg",
+    rotation: "-2deg",
+  },
+  {
+    name: "Vinshitha Daniel ",
+    role: "Design Lead",
+    image: "/assets/images/team/member4.jpg",
+    rotation: "3deg",
+  },
+  
 ];
 
 function Team() {
