@@ -20,16 +20,16 @@ const teamMembers = [
     image: "/assets/images/team/member 3.png",
     rotation: "-2deg",
   },
+   {
+    name: "Bhanoji Rao",
+    role: "Video Editing Lead",
+    image: "/assets/images/team/member 5.png",
+    rotation: "3deg",
+  },
   {
     name: "Vinshitha Daniel ",
     role: "Design Lead",
     image: "/assets/images/team/member 4.png",
-    rotation: "3deg",
-  },
-  {
-    name: "Bhanoji Rao",
-    role: "Video Editing Lead",
-    image: "/assets/images/team/member 5.png",
     rotation: "-2deg",
   },
   {
