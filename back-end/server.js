@@ -18,6 +18,7 @@ const app = express();
 
 const PORT = process.env.PORT || 5000;
 
+// Validate required environment variables
 const requiredEnv = [
   "MONGO_URI",
   "JWT_SECRET",
@@ -32,18 +33,20 @@ for (const key of requiredEnv) {
   }
 }
 
-if (process.env.JWT_SECRET.length < 9) {
-  throw new Error("JWT_SECRET must contain at least 9 characters.");
+if (process.env.JWT_SECRET.length < 32) {
+  throw new Error("JWT_SECRET must contain at least 32 characters.");
 }
 
 // Security middleware
 app.use(helmet());
 
+const allowedOrigins = process.env.CLIENT_URL
+  .split(",")
+  .map((url) => url.trim().replace(/\/+$/, ""));
+
 app.use(
   cors({
-    origin: process.env.CLIENT_URL.split(",").map((url) =>
-      url.trim()
-    ),
+    origin: allowedOrigins,
     methods: ["GET", "POST", "PATCH", "DELETE"],
     allowedHeaders: ["Content-Type", "Authorization"],
   })
@@ -51,7 +54,7 @@ app.use(
 
 app.use(express.json({ limit: "10kb" }));
 
-// Rate limits
+// Contact form rate limiter
 const contactLimiter = rateLimit({
   windowMs: 15 * 60 * 1000,
   limit: 5,
@@ -63,17 +66,7 @@ const contactLimiter = rateLimit({
   },
 });
 
-const applicationLimiter = rateLimit({
-  windowMs: 60 * 60 * 1000,
-  limit: 5,
-  standardHeaders: "draft-8",
-  legacyHeaders: false,
-  message: {
-    success: false,
-    message: "Too many applications. Please try again later.",
-  },
-});
-
+// Admin login rate limiter
 const loginLimiter = rateLimit({
   windowMs: 15 * 60 * 1000,
   limit: 5,
@@ -96,7 +89,7 @@ app.get("/", (req, res) => {
 // API routes
 app.use("/api/contact", contactLimiter, contactRoutes);
 
-app.use("/api/applications", applicationLimiter, applicationRoutes);
+app.use("/api/applications", applicationRoutes);
 
 app.use("/api/admin/login", loginLimiter);
 
@@ -112,7 +105,7 @@ app.use((req, res) => {
 
 // Global error handler
 app.use((error, req, res, next) => {
-  console.error(error);
+  console.error("Server error:", error);
 
   res.status(error.status || 500).json({
     success: false,
